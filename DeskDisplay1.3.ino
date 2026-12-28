@@ -33,8 +33,8 @@
 #include <stdlib.h>
 
 // ============================== CONFIG ==============================
-const char* WIFI_SSID = "Sai";
-const char* WIFI_PASS = "12345678";
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASS = "WIFI_PASSWORD";
 #define HOSTNAME          "deskdisplay"
 #define TZ_OFFSET_SEC     19800       // IST (UTC+5:30)
 #define TOUCH_ACTIVE_HIGH true
