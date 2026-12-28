@@ -1,5 +1,5 @@
 # Desk-Smart-Clock
-DeskDisplay ESP8266
+DeskDisplay ESP8266 / ESP 32 Dev kit
 
 A small Wi-Fi desk dashboard for a LOLIN NodeMCU V3 (ESP8266), 128×160 ST7735 TFT, and TTP223B touch sensor. The display is rotated to landscape (160×128) and uses a dark blue background with cyan and magenta accents.
 
