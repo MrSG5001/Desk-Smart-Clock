@@ -36,12 +36,11 @@ Keep ESP8266 GPIO signals at 3.3V. Never connect 5V to a GPIO.
 
 1. Install Arduino IDE and select **NodeMCU 1.0 (ESP-12E Module)**.
 2. Install **Adafruit GFX Library** and **Adafruit ST7735 and ST7789 Library** through Library Manager.
-3. Copy `secrets.example.h` to `secrets.h`. Put your 2.4 GHz Wi-Fi name and password in `secrets.h`.
+3. Put your 2.4 GHz Wi-Fi name and password in DeskDisplay.ino file (Line 13 & 14).
 4. Open `DeskDisplay.ino` and upload it to the NodeMCU.
 5. Keep only one `.ino` sketch in the Arduino sketch folder to avoid duplicate `setup()` and global definitions.
 6. Open the TFT page shown in the clock footer from a phone on the same Wi-Fi. The fallback access point is available if Wi-Fi cannot connect.
 
-`secrets.h` is ignored by Git. Do not commit it.
 
 ## PC helper
 
@@ -51,3 +50,4 @@ Use Python 3.12 or newer on Windows. Install its packages and run it with the ES
 py -3.12 -m pip install psutil winrt-Windows.Media.Control
 py -3.12 .\pc_helper_music.py 10.100.89.7
 ```
+Use IP address shown on display
