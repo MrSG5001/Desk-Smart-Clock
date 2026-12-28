@@ -1,6 +1,8 @@
 # Desk-Smart-Clock
 DeskDisplay ESP8266 / ESP 32 Dev kit
 
+<img width="1280" height="960" alt="photo_2026-12-28_16-44-15" src="https://github.com/user-attachments/assets/c1ad32a0-e974-4184-8823-416d8d236ed0" />
+
 A small Wi-Fi desk dashboard for a LOLIN NodeMCU V3 (ESP8266), 128×160 ST7735 TFT, and TTP223B touch sensor. The display is rotated to landscape (160×128) and uses a dark blue background with cyan and magenta accents.
 
 ## Features
@@ -36,7 +38,7 @@ Keep ESP8266 GPIO signals at 3.3V. Never connect 5V to a GPIO.
 
 1. Install Arduino IDE and select **NodeMCU 1.0 (ESP-12E Module)**.
 2. Install **Adafruit GFX Library** and **Adafruit ST7735 and ST7789 Library** through Library Manager.
-3. Put your 2.4 GHz Wi-Fi name and password in DeskDisplay.ino file (Line 13 & 14).
+3. Put your 2.4 GHz Wi-Fi name and password in DeskDisplay.ino file (Line 36 & 37).
 4. Open `DeskDisplay.ino` and upload it to the NodeMCU.
 5. Keep only one `.ino` sketch in the Arduino sketch folder to avoid duplicate `setup()` and global definitions.
 6. Open the TFT page shown in the clock footer from a phone on the same Wi-Fi. The fallback access point is available if Wi-Fi cannot connect.
@@ -51,3 +53,11 @@ py -3.12 -m pip install psutil winrt-Windows.Media.Control
 py -3.12 .\pc_helper_music.py 10.100.89.7
 ```
 Use IP address shown on display
+
+
+
+
+<img width="1280" height="960" alt="photo_2026-12-28_16-44-11" src="https://github.com/user-attachments/assets/e57364e4-89b8-4751-8a2c-a97597c95377" />
+
+<img width="1280" height="960" alt="photo_2026-12-28_16-44-05" src="https://github.com/user-attachments/assets/a483576e-2aba-43d8-9ed5-ad60c3a3c593" />
+
